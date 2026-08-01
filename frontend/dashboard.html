@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Management Portal</h1>
+</header>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Menu</h2>
+
+        <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Students</a></li>
+            <li><a href="#">Attendance</a></li>
+            <li><a href="#">Marks</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="index.html">Logout</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p> 
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <p>92%</p>
+            </div>
+
+            <div class="card">
+                <h3>Results</h3>
+                <p>85%</p>
+            </div>
+
+            <div class="card">
+                <h3>Notices</h3>
+                <p>5 New</p>
+            </div>
+
+        </div>
+
+        <section class="welcome">
+            <h3>Welcome Admin!</h3>
+            <p>
+                Manage student records, attendance, marks,
+                and academic details from this dashboard.
+            </p>
+        </section>
+
+    </main>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Student Management Portal</p>
+</footer>
+<script>
+  let students = JSON.parse(localStorage.getItem('students')) || [];
+  document.getElementById('totalStudents').innerText = students.length;
+</script>
+</body>
+</html>

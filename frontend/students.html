@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Management</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Student Management Portal</h1>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="students.html">Students</a>
+  </nav>
+</header>
+
+<main class="main-content">
+
+  <h2>Student Management</h2>
+
+  <input type="text" id="search" placeholder="Search student by name...">
+
+  <div class="form-box">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="roll" placeholder="Roll Number">
+    <input type="text" id="department" placeholder="Department">
+
+    <button class="btn" onclick="addStudent()">Add Student</button>
+<button class="btn" onclick="checkData()">Check Data</button>
+  </div>
+
+  <table class="student-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Roll</th>
+        <th>Department</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="studentList"></tbody>
+  </table>
+
+</main>
+
+<script src="js/students.js"></script>
+</body>
+</html>
